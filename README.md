@@ -1,4 +1,10 @@
+I haven't seen any public record of a way to get Lego Racers' rather unique sound effect files, so I figured I'd do it myself and share it here! It was a grueling process of trial and error with many programs failing, but eventually success was had with converting this beautiful game's sound effects to WAV format.
+
 This is all with Windows. Sorry if you're using a different OS, I did it in windows 10/11.
+
+
+
+
 
 0: Make a folder to contain all of this mess. It will get messy.
 
@@ -101,6 +107,11 @@ and press enter.
 Final thoughts:
 I do think that some of the audio maybe has some weird background noise to it, and isn't as clean as it could be. If anyone figures out how to clean these sounds up, I'd love to hear about it! Perhaps using a different program, a different Hz number, or something else.
 
+
+The goal of this was to have usable sound effect files for music making. I have indeed made some music with these sounds, feel free to check it out:
+https://open.spotify.com/track/4EXqAxPw2o3Hdy9iXRzmFn?si=051f6634c7884115
+
 If you have questions / want to contact me, go right ahead!
 
 Discord: davidthecabbage  
+
