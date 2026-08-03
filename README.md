@@ -102,5 +102,5 @@ Final thoughts:
 I do think that some of the audio maybe has some weird background noise to it, and isn't as clean as it could be. If anyone figures out how to clean these sounds up, I'd love to hear about it! Perhaps using a different program, a different Hz number, or something else.
 
 If you have questions / want to contact me, go right ahead!
-
+.
 **Discord:** davidthecabbage
