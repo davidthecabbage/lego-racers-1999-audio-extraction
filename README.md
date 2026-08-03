@@ -9,6 +9,7 @@
 4: The data1.cab will have been extracted, and where you specified the decrypted folder will go, you will find a folder named "Program_Files_Group". Inside of this folder, there are a bunch of different file types like .tun, .dll, .avi, and .JAM. If you are here, congrats! You're at the SECOND level towards getting these sound effects. What we're looking for within this Program_Files_Group is the LEGO.JAM file - this is the archive file with the sound effects in it.
 
 5: Use the JAM extractor tool that Rock Raiders united graciously provided at: https://rockraidersunited.com/topic/2470-legojam-file-extractor/
+
 This was a unique process. When you extract the tool from the zip folder it downloads in, you'll have a folder with a bunch of files inside of it, including a "JAMExtractor.exe" file. Usually I'd just run a .exe file and go from there, but the creator of the jam extractor also let the program run if you just drag your LEGO.JAM file ONTO the JAMExtractor.exe application, without even running it. Literally dragging the LEGO.JAM file onto the icon of the .exe file. When I drag LEGO.JAM over the JAMExtractor.exe, a message opens up next to my mouse pointer that says "open with Lego Racers JAM extractor." Doing that is what worked for me. 
 
 6: When the JAMExtractor works, it creates a copy of your JAM file, but now accessible, inside of the file directory where the LEGO.JAM file came from - in my case, that's just the Program_Files_Group. This file is just named LEGO. And that means that we're in one layer deeper, the THIRD layer of decrypted files! 
