@@ -1,6 +1,7 @@
 0: Make a folder to contain all of this mess. It will get messy.
 
-1: Get the Lego Racers 1999 iso.
+1: Get the Lego Racers 1999 iso:
+![picture leading to lego racers iso](Screenshots/Step 1.png)
 
 2: Mount the iso, letting you see the FIRST level of files.
 
